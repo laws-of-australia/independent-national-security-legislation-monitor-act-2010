@@ -1,7 +1,6 @@
 # Index
 
 - [title](other/title.md)
-- [The Parliament of Australia enacts:](other/enacting-words.md)
 - [Part 1— · Preliminary](other/Part-1.md)
 - [1 · Short title](section-001.md)
 - [2 · Commencement](section-002.md)
