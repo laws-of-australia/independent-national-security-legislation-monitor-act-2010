@@ -18,7 +18,7 @@
 
 (c) if a matter relating to counter‑terrorism or national security is referred to the Monitor by the Prime Minister—to report on the reference;
 
-(d) to assess whether Australia’s counter-terrorism or national security legislation is being used for matters unrelated to terrorism and national security.
+(d) to assess whether Australia’s counter‑terrorism or national security legislation is being used for matters unrelated to terrorism and national security.
 
 (1A) If a matter is referred to the Independent National Security Legislation Monitor by the Committee on Intelligence and Security, the Monitor may perform the function set out in paragraph (1)(a) or (b) in relation to the matter.
 
