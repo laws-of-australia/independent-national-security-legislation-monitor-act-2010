@@ -38,11 +38,11 @@ head means:
 
 (e) in relation to the Australian Secret Intelligence Service—the Director‑General of the Australian Secret Intelligence Service; or
 
-(f) in relation to the part of the Defence Department known as the Defence Imagery and Geospatial Organisation—the Director of that part of the Department; or
+(f) in relation to the part of the Defence Department known as the Australian Geospatial‑Intelligence Organisation—the Director of that part of the Department; or
 
 (g) in relation to the part of the Defence Department known as the Defence Intelligence Organisation—the Director of that part of the Department; or
 
-(h) in relation to the part of the Defence Department known as the Defence Signals Directorate—the Director of that part of the Department; or
+(h) in relation to the part of the Defence Department known as the Australian Signals Directorate—the Director of that part of the Department; or
 
 (i) in relation to any other part of the Defence Department—the Chief of the Defence Force and the Secretary of the Department; or
 
@@ -72,11 +72,11 @@ law enforcement or security agency means any of the following agencies:
 
 (f) the Australian Defence Force;
 
-(g) the part of the Defence Department known as the Defence Imagery and Geospatial Organisation;
+(g) the part of the Defence Department known as the Australian Geospatial‑Intelligence Organisation;
 
 (h) the part of the Defence Department known as the Defence Intelligence Organisation;
 
-(i) the part of the Defence Department known as the Defence Signals Directorate;
+(i) the part of the Defence Department known as the Australian Signals Directorate;
 
 (j) the Office of National Assessments established by the Office of National Assessments Act 1977;
 
