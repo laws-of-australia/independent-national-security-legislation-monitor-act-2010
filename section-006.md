@@ -22,6 +22,16 @@
 
 (1A) If a matter is referred to the Independent National Security Legislation Monitor by the Committee on Intelligence and Security, the Monitor may perform the function set out in paragraph (1)(a) or (b) in relation to the matter.
 
+(1B) The Independent National Security Legislation Monitor must complete the review under paragraph (1)(a) of the following counter‑terrorism and national security legislation by 7 September 2017:
+
+(a) Division 3 of Part III of the Australian Security Intelligence Organisation Act 1979 and any other provision of that Act as far as it relates to that Division;
+
+(b) Division 3A of Part IAA of the Crimes Act 1914 and any other provision of that Act as far as it relates to that Division;
+
+(c) Divisions 104 and 105 of the Criminal Code and any other provision of the Criminal Code Act 1995 as far as it relates to those Divisions;
+
+(d) sections 119.2 and 119.3 of the Criminal Code and any other provision of the Criminal Code Act 1995 as far as it relates to those sections.
+
 (2) To avoid doubt, the following are not functions of the Independent National Security Legislation Monitor:
 
 (a) to review the priorities of, and use of resources by, agencies that have functions relating to, or are involved in the implementation of, Australia’s counter‑terrorism and national security legislation;
