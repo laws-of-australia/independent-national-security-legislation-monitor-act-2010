@@ -32,8 +32,6 @@ head means:
 
 (b) in relation to the Australian Crime Commission—the Chief Executive Officer of the Australian Crime Commission; or
 
-(c) in relation to Customs—the Chief Executive Officer of Customs; or
-
 (d) in relation to the Australian Security Intelligence Organisation—the Director‑General of Security; or
 
 (e) in relation to the Australian Secret Intelligence Service—the Director‑General of the Australian Secret Intelligence Service; or
@@ -56,6 +54,8 @@ head means:
 
 (l) in relation to a State or Territory government agency—the person holding, or performing the duties of, the principal office in respect of the agency.
 
+Immigration and Border Protection Department means the Department administered by the Minister administering the Australian Border Force Act 2015.
+
 Independent National Security Legislation Monitor means the person appointed in accordance with section 11.
 
 law enforcement or security agency means any of the following agencies:
@@ -64,7 +64,7 @@ law enforcement or security agency means any of the following agencies:
 
 (b) the Australian Crime Commission;
 
-(c) Customs;
+(c) the Immigration and Border Protection Department;
 
 (d) the Australian Security Intelligence Organisation;
 
