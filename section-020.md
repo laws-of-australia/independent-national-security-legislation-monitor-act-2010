@@ -1,6 +1,6 @@
 ## 20 · Acting Independent National Security Legislation Monitor
 
-The Prime Minister may appoint a person to act as the Independent National Security Legislation Monitor:
+The Attorney‑General may appoint a person to act as the Independent National Security Legislation Monitor:
 
 (a) during a vacancy in the office of the Monitor (whether or not an appointment has previously been made to the office); or
 

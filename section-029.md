@@ -1,14 +1,14 @@
 ## 29 · Annual report
 
-(1) The Independent National Security Legislation Monitor must prepare and give to the Prime Minister a report (an annual report):
+(1) The Independent National Security Legislation Monitor must prepare and give to the Attorney‑General a report (an annual report):
 
 (a) relating to the performance of the Monitor’s functions as set out in paragraphs 6(1)(a) and (b); and
 
 (b) containing such details relating to the performance of the Monitor’s function as set out in paragraph 6(1)(c) as the Monitor considers appropriate.
 
-(2) The annual report must be given to the Prime Minister as soon as practicable after 30 June in each financial year and, in any event, by the following 31 December.
+(2) The annual report must be given to the Attorney‑General as soon as practicable after 30 June in each financial year and, in any event, by the following 31 December.
 
-(2A) If the Independent National Security Legislation Monitor considers that the annual report contains information of the kind referred to in subsection (3), the Monitor must also prepare and give to the Prime Minister, at the same time as the annual report, a version of the report which does not contain that information (a declassified annual report).
+(2A) If the Independent National Security Legislation Monitor considers that the annual report contains information of the kind referred to in subsection (3), the Monitor must also prepare and give to the Attorney‑General, at the same time as the annual report, a version of the report which does not contain that information (a declassified annual report).
 
 (3) The information specified by this subsection is information of the following kind:
 
@@ -40,7 +40,7 @@
 
 (4) In determining whether an annual report contains information of the kind referred to in subsection (3), the Independent National Security Legislation Monitor may consult the responsible Minister or responsible Ministers concerned.
 
-(5) The Prime Minister must cause a copy of:
+(5) The Attorney‑General must cause a copy of:
 
 (a) each annual report; or
 
@@ -48,4 +48,4 @@
 
 to be presented to each House of the Parliament within 15 sitting days of that House after the day on which he or she receives the report.
 
-(8) Section 34C of the Acts Interpretation Act 1901 does not apply in relation to a report given to the Prime Minister under this section.
+(8) Section 34C of the Acts Interpretation Act 1901 does not apply in relation to a report given to the Attorney‑General under this section.

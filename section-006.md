@@ -18,7 +18,7 @@
 
 (iii) remains necessary;
 
-(c) if a matter relating to counter‑terrorism or national security is referred to the Monitor by the Prime Minister—to report on the reference;
+(c) if a matter relating to counter‑terrorism or national security is referred to the Monitor by a Minister under section 7—to report on the reference;
 
 (d) to assess whether Australia’s counter‑terrorism or national security legislation is being used for matters unrelated to terrorism and national security.
 

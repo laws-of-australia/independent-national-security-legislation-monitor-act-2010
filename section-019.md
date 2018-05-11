@@ -16,6 +16,6 @@
 
 (b) if the Monitor fails, without reasonable excuse, to comply with section 16; or
 
-(c) if the Monitor engages, except with the Prime Minister’s written consent, in paid employment that conflicts or may conflict with the proper performance of the Monitor’s duties; or
+(c) if the Monitor engages, except with the Attorney‑General’s written consent, in paid employment that conflicts or may conflict with the proper performance of the Monitor’s duties; or
 
 (d) if the Monitor is absent, except on leave of absence granted under section 14, for 7 consecutive days or for 14 days in any 12 months.
