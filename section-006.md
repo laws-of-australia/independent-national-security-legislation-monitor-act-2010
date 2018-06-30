@@ -24,15 +24,13 @@
 
 (1A) If a matter is referred to the Independent National Security Legislation Monitor by the Committee on Intelligence and Security, the Monitor may perform the function set out in paragraph (1)(a) or (b) in relation to the matter.
 
-(1B) The Independent National Security Legislation Monitor must complete the review under paragraph (1)(a) of the following counter‑terrorism and national security legislation by 7 September 2017:
+(1B) The Independent National Security Legislation Monitor must, as soon as practicable after the third anniversary of the day the National Security Legislation Amendment (Espionage and Foreign Interference) Act 2018 receives the Royal Assent, begin a review under paragraph (1)(a) of the following provisions of Chapter 5 of the Criminal Code:
 
-(a) Division 3 of Part III of the Australian Security Intelligence Organisation Act 1979 and any other provision of that Act as far as it relates to that Division;
+(a) Division 82 (sabotage);
 
-(b) Division 3A of Part IAA of the Crimes Act 1914 and any other provision of that Act as far as it relates to that Division;
+(b) Part 5.2 (espionage and related offences);
 
-(c) Divisions 104 and 105 of the Criminal Code and any other provision of the Criminal Code Act 1995 as far as it relates to those Divisions;
-
-(d) sections 119.2 and 119.3 of the Criminal Code and any other provision of the Criminal Code Act 1995 as far as it relates to those sections.
+(c) Part 5.6 (secrecy of information).
 
 (1C) The Independent National Security Legislation Monitor must complete the review under subparagraph (1)(a)(ia) before the end of 5 years after the day the Criminal Code Amendment (High Risk Terrorist Offenders) Act 2016 received the Royal Assent.
 
