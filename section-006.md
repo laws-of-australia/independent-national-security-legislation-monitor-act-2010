@@ -20,7 +20,9 @@
 
 (c) if a matter relating to counter‑terrorism or national security is referred to the Monitor by a Minister under section 7—to report on the reference;
 
-(d) to assess whether Australia’s counter‑terrorism or national security legislation is being used for matters unrelated to terrorism and national security.
+(d) to assess whether Australia’s counter‑terrorism or national security legislation is being used for matters unrelated to terrorism and national security;
+
+(e) the function conferred by subsection (1D).
 
 (1A) If a matter is referred to the Independent National Security Legislation Monitor by the Committee on Intelligence and Security, the Monitor may perform the function set out in paragraph (1)(a) or (b) in relation to the matter.
 
@@ -33,6 +35,12 @@
 (c) Part 5.6 (secrecy of information).
 
 (1C) The Independent National Security Legislation Monitor must complete the review under subparagraph (1)(a)(ia) before the end of 5 years after the day the Criminal Code Amendment (High Risk Terrorist Offenders) Act 2016 received the Royal Assent.
+
+(1D) The Independent National Security Legislation Monitor must:
+
+(a) review the operation, effectiveness and implications of the amendments made by the Telecommunications and Other Legislation Amendment (Assistance and Access) Act 2018; and
+
+(b) do so as soon as practicable after the 18‑month period beginning on the day that Act receives the Royal Assent.
 
 (2) To avoid doubt, the following are not functions of the Independent National Security Legislation Monitor:
 
