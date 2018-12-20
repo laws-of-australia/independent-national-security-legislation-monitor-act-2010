@@ -46,7 +46,7 @@ head means:
 
 (i) in relation to any other part of the Defence Department—the Chief of the Defence Force and the Secretary of the Department; or
 
-(j) in relation to the Office of National Assessments established by the Office of National Assessments Act 1977—the Director‑General of the Office of National Assessments; or
+(j) in relation to the Office of National Intelligence—the Director‑General of National Intelligence; or
 
 (k) in relation to any other Commonwealth government agency:
 
@@ -80,7 +80,7 @@ law enforcement or security agency means any of the following agencies:
 
 (h) the part of the Defence Department known as the Defence Intelligence Organisation;
 
-(j) the Office of National Assessments established by the Office of National Assessments Act 1977;
+(j) the Office of National Intelligence;
 
 (k) the police force of a State or Territory;
 
