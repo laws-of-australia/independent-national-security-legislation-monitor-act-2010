@@ -24,7 +24,9 @@ counter‑terrorism and national security legislation means the following provis
 
 (e) Part IIIAAA of the Defence Act 1903 and any other provision of that Act as far as it relates to that Part;
 
-(f) the National Security Information (Criminal and Civil Proceedings) Act 2004.
+(f) the National Security Information (Criminal and Civil Proceedings) Act 2004;
+
+(g) Part 2 of the Counter‑Terrorism (Temporary Exclusion Orders) Act 2019 and any other provision of that Act as far as it relates to that Part.
 
 Defence Department means the Department of State that deals with defence and that is administered by the Minister administering section 1 of the Defence Act 1903.
 
