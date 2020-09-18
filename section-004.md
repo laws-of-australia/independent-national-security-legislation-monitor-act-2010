@@ -6,7 +6,7 @@ Committee on Intelligence and Security means the Parliamentary Joint Committee o
 
 counter‑terrorism and national security legislation means the following provisions of Commonwealth law:
 
-(aa) sections 33AA, 35 and 35A of the Australian Citizenship Act 2007 and any other provision of that Act as far as it relates to those sections;
+(aa) Subdivision C of Division 3 of Part 2 of the Australian Citizenship Act 2007 (citizenship cessation determinations) and any other provision of that Act as far as it relates to that Subdivision;
 
 (a) Division 3 of Part III of the Australian Security Intelligence Organisation Act 1979 and any other provision of that Act as far as it relates to that Division;
 
