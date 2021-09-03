@@ -6,8 +6,6 @@
 
 (i) Australia’s counter‑terrorism and national security legislation; and
 
-(ia) without limiting subparagraph (i), Division 105A of the Criminal Code and any other provision of that Code as far as it relates to that Division; and
-
 (ii) any other law of the Commonwealth to the extent that it relates to Australia’s counter‑terrorism and national security legislation;
 
 (b) to consider, on his or her own initiative, whether any legislation mentioned in paragraph (a):
@@ -34,7 +32,11 @@
 
 (c) Part 5.6 (secrecy of information).
 
-(1C) The Independent National Security Legislation Monitor must complete the review under subparagraph (1)(a)(ia) before the end of 5 years after the day the Criminal Code Amendment (High Risk Terrorist Offenders) Act 2016 received the Royal Assent.
+(1C) The Independent National Security Legislation Monitor must:
+
+(a) review the operation, effectiveness and implications of Division 105A of the Criminal Code and any other provision of that Code as far as it relates to that Division; and
+
+(b) complete the review as soon as practicable after 7 December 2021.
 
 (1D) The Independent National Security Legislation Monitor must:
 
