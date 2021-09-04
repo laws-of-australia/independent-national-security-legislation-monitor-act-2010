@@ -20,7 +20,9 @@
 
 (d) to assess whether Australia’s counter‑terrorism or national security legislation is being used for matters unrelated to terrorism and national security;
 
-(e) the function conferred by subsection (1D).
+(e) the function conferred by subsection (1D);
+
+(f) the function conferred by subsection (1E).
 
 (1A) If a matter is referred to the Independent National Security Legislation Monitor by the Committee on Intelligence and Security, the Monitor may perform the function set out in paragraph (1)(a) or (b) in relation to the matter.
 
@@ -43,6 +45,12 @@
 (a) review the operation, effectiveness and implications of the amendments made by the Telecommunications and Other Legislation Amendment (Assistance and Access) Act 2018; and
 
 (b) do so as soon as practicable after the 18‑month period beginning on the day that Act receives the Royal Assent.
+
+(1E) The Independent National Security Legislation Monitor must:
+
+(a) review the operation, effectiveness and implications of the amendments made by Schedules 1, 2 and 3 to the Surveillance Legislation Amendment (Identify and Disrupt) Act 2021; and
+
+(b) commence to do so before the end of the 3‑year period beginning on the day that Act receives the Royal Assent.
 
 (2) To avoid doubt, the following are not functions of the Independent National Security Legislation Monitor:
 
