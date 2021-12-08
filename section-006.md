@@ -16,15 +16,19 @@
 
 (iii) remains necessary;
 
+(ba) to report on matters relating to the performance of the Monitor’s functions as set out in paragraphs (a) and (b);
+
+(bb) to report on reviews completed under subsections (1B) and (1C);
+
 (c) if a matter relating to counter‑terrorism or national security is referred to the Monitor by a Minister under section 7—to report on the reference;
+
+(ca) if a matter is referred to the Monitor by the Committee on Intelligence and Security under section 7A, and the Monitor decides to perform the function under paragraph (1)(a) or (b) in relation to the reference—to report on that reference;
 
 (d) to assess whether Australia’s counter‑terrorism or national security legislation is being used for matters unrelated to terrorism and national security;
 
-(e) the function conferred by subsection (1D);
-
 (f) the function conferred by subsection (1E).
 
-(1A) If a matter is referred to the Independent National Security Legislation Monitor by the Committee on Intelligence and Security, the Monitor may perform the function set out in paragraph (1)(a) or (b) in relation to the matter.
+(1A) If a matter is referred to the Independent National Security Legislation Monitor by the Committee on Intelligence and Security under section 7A, the Monitor may perform the function set out in paragraph (1)(a), (b) or (ca) in relation to the matter.
 
 (1B) The Independent National Security Legislation Monitor must, as soon as practicable after the third anniversary of the day the National Security Legislation Amendment (Espionage and Foreign Interference) Act 2018 receives the Royal Assent, begin a review under paragraph (1)(a) of the following provisions of Chapter 5 of the Criminal Code:
 
@@ -39,12 +43,6 @@
 (a) review the operation, effectiveness and implications of Division 105A of the Criminal Code and any other provision of that Code as far as it relates to that Division; and
 
 (b) complete the review as soon as practicable after 7 December 2021.
-
-(1D) The Independent National Security Legislation Monitor must:
-
-(a) review the operation, effectiveness and implications of the amendments made by the Telecommunications and Other Legislation Amendment (Assistance and Access) Act 2018; and
-
-(b) do so as soon as practicable after the 18‑month period beginning on the day that Act receives the Royal Assent.
 
 (1E) The Independent National Security Legislation Monitor must:
 

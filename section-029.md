@@ -2,9 +2,11 @@
 
 (1) The Independent National Security Legislation Monitor must prepare and give to the Attorney‑General a report (an annual report):
 
-(a) relating to the performance of the Monitor’s functions as set out in paragraphs 6(1)(a) and (b); and
+(a) relating to the performance of the Monitor’s functions as set out in paragraphs 6(1)(a) and (b), including information relating to the performance of the Monitor’s functions as set out in subsection 6(1A); and
 
 (b) containing such details relating to the performance of the Monitor’s function as set out in paragraph 6(1)(c) as the Monitor considers appropriate.
+
+(1A) Despite paragraph (1)(a), the annual report need not include information described in that paragraph if such information is already included in a report prepared under section 29A.
 
 (2) The annual report must be given to the Attorney‑General as soon as practicable after 30 June in each financial year and, in any event, by the following 31 December.
 
@@ -46,6 +48,10 @@
 
 (b) if an annual report contains information of the kind referred to in subsection (3)—the corresponding declassified annual report;
 
-to be presented to each House of the Parliament within 15 sitting days of that House after the day on which he or she receives the report.
+to be presented to each House of the Parliament within the earlier of:
+
+(c) 15 sitting days of that House after the day on which he or she receives the report; or
+
+(d) 30 days after the day on which he or she receives the report.
 
 (8) Section 34C of the Acts Interpretation Act 1901 does not apply in relation to a report given to the Attorney‑General under this section.

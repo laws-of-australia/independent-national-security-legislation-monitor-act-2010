@@ -26,4 +26,8 @@ Presenting copies of reports to the Parliament
 
 (b) if a report contains information of the kind referred to in subsection 29(3)—the corresponding declassified report;
 
-to be presented to each House of the Parliament within 15 sitting days of that House after the day on which he or she receives the report.
+to be presented to each House of the Parliament within the earlier of:
+
+(c) 15 sitting days of that House after the day on which he or she receives the report; or
+
+(d) 30 days after the day on which he or she receives the report.

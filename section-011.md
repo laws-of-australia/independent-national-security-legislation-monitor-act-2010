@@ -1,6 +1,6 @@
 ## 11 · Appointment
 
-(1) The Independent National Security Legislation Monitor is to be appointed by the Governor‑General by written instrument, on a part‑time basis.
+(1) The Independent National Security Legislation Monitor is to be appointed by the Governor‑General by written instrument, on a part‑time or full‑time basis.
 
 (2) Before a recommendation is made to the Governor‑General for the appointment of a person as the Independent National Security Legislation Monitor, the Prime Minister must consult with the Leader of the Opposition in the House of Representatives.
 

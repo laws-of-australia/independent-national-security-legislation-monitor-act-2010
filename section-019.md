@@ -16,6 +16,10 @@
 
 (b) if the Monitor fails, without reasonable excuse, to comply with section 16; or
 
-(c) if the Monitor engages, except with the Attorney‑General’s written consent, in paid employment that conflicts or may conflict with the proper performance of the Monitor’s duties; or
+(ba) if the Monitor is appointed on a full‑time basis—the Monitor engages, except with the Attorney‑General’s written consent, in paid employment outside the duties of his or her office;
 
-(d) if the Monitor is absent, except on leave of absence granted under section 14, for 7 consecutive days or for 14 days in any 12 months.
+(c) if the Monitor is appointed on a part‑time basis—the Monitor engages, except with the Attorney‑General’s written consent, in paid employment that conflicts or may conflict with the proper performance of the Monitor’s duties; or
+
+(ca) if the Monitor is appointed on a full‑time basis—the Monitor is absent, except on leave of absence granted under subsection 14(2), for 14 consecutive days or for 28 days in any 12 months; or
+
+(d) if the Monitor is appointed on a part‑time basis—the Monitor is absent, except on leave of absence granted under subsection 14(3), for 7 consecutive days or for 14 days in any 12 months.
